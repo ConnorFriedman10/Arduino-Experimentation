@@ -5,6 +5,7 @@ int myFunction(int, int);
 
 void setup() {
   // put your setup code here, to run once:
+  //trynna get my github profile to be green lmao
   pinMode(LED_BUILTIN, OUTPUT);
   Serial.begin(9600);
 }
